@@ -5,6 +5,9 @@
 #include <utility>
 #include <vector>
 
+
+// PS - It compiled and the answer was right so I am hoping this is correct. 
+// I haven't touched C++ in a while. 
 int main() {
     std::ifstream file("input.txt");
     if (!file) {
